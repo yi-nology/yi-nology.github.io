@@ -37,22 +37,33 @@
     sort: 'pushed',
   };
 
-  /* ── 主题 ─────────────────────────────────────────────── */
+  /* ── 主题（默认跟随系统；手动切换后记住偏好） ── */
   const THEME_KEY = 'yi-nology-theme';
   const root = document.documentElement;
+  const schemeLight = window.matchMedia('(prefers-color-scheme: light)');
 
-  const applyTheme = (theme) => {
+  const applyTheme = (theme, persist) => {
     root.dataset.theme = theme;
-    try { localStorage.setItem(THEME_KEY, theme); } catch (_) { /* 隐私模式忽略 */ }
+    if (persist) {
+      try { localStorage.setItem(THEME_KEY, theme); } catch (_) { /* 隐私模式忽略 */ }
+    }
   };
 
   const stored = (() => {
-    try { return localStorage.getItem(THEME_KEY); } catch (_) { return null; }
+    try {
+      const t = localStorage.getItem(THEME_KEY);
+      return t === 'dark' || t === 'light' ? t : null;
+    } catch (_) { return null; }
   })();
-  applyTheme(stored || 'dark');
+  applyTheme(stored || (schemeLight.matches ? 'light' : 'dark'), false);
+  if (!stored) {
+    const onScheme = (e) => applyTheme(e.matches ? 'light' : 'dark', false);
+    if (schemeLight.addEventListener) schemeLight.addEventListener('change', onScheme);
+    else if (schemeLight.addListener) schemeLight.addListener(onScheme);
+  }
 
   $('#themeToggle')?.addEventListener('click', () => {
-    applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+    applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true);
   });
 
   /* ── 导航滚动态 ───────────────────────────────────────── */

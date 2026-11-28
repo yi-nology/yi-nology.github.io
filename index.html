@@ -2,6 +2,17 @@
 <html lang="zh-CN" data-theme="dark">
 <head>
 <meta charset="utf-8">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('yi-nology-theme');
+      if (t !== 'dark' && t !== 'light') {
+        t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>yi-nology · 把复杂运维变简单</title>
 <meta name="description" content="yi-nology 是一个开发者工具组织：Kubernetes 可视化监控、Git 基础设施、Agent 原生运维。面向研发与运维团队的 Go / Rust / TypeScript 工具箱。">
@@ -290,7 +301,7 @@
           </p>
           <div class="card-foot">
             <div class="chips"><span class="chip">Go</span><span class="chip">Hertz</span><span class="chip">Eino</span></div>
-            <a class="card-link" href="https://github.com/yi-nology/bianque" target="_blank" rel="noopener">
+            <a class="card-link" href="https://github.com/yi-nology/bianque-hub" target="_blank" rel="noopener">
               源码 <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </div>
@@ -316,6 +327,26 @@
           </div>
         </article>
 
+        <article class="card" data-accent="#A78BFA">
+          <div class="card-head">
+            <span class="card-icon" style="--c:#A78BFA"><svg width="20" height="20" aria-hidden="true"><use href="#i-review"/></svg></span>
+            <div>
+              <h3 class="card-title">Argus</h3>
+              <p class="card-tag">AI 代码审查机器人</p>
+            </div>
+          </div>
+          <p class="card-desc">
+            多 agent 编排的代码审查——R1-R5 需求复核 / 影响面 / 专家插件 / 确定性裁决；
+            审查工作台管任务、修复审批与合并资格门，工程交付中心覆盖 docker-compose / Helm / 裸 K8s。
+          </p>
+          <div class="card-foot">
+            <div class="chips"><span class="chip">Go</span><span class="chip">Multi-agent</span><span class="chip">React</span></div>
+            <a class="card-link" href="https://github.com/yi-nology/argus-service" target="_blank" rel="noopener">
+              源码 <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+        </article>
+
         <article class="card" data-accent="#F59E0B">
           <div class="card-head">
             <span class="card-icon" style="--c:#F59E0B"><svg width="20" height="20" aria-hidden="true"><use href="#i-rainbow"/></svg></span>
@@ -336,6 +367,26 @@
           </div>
         </article>
 
+        <article class="card" data-accent="#22D3EE">
+          <div class="card-head">
+            <span class="card-icon" style="--c:#22D3EE"><svg width="20" height="20" aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <div>
+              <h3 class="card-title">JumpServer MCP</h3>
+              <p class="card-tag">堡垒机管理面 + 执行面</p>
+            </div>
+          </div>
+          <p class="card-desc">
+            管理面管资产、账号、授权、命令过滤与审计检索（97 个工具），执行面经堡垒机跑命令、传文件（15 个工具）；
+            共用 kit 底座——协议层、门禁、输出契约、留痕与凭据脱敏。
+          </p>
+          <div class="card-foot">
+            <div class="chips"><span class="chip">Go</span><span class="chip">MCP</span><span class="chip">Ops</span></div>
+            <a class="card-link" href="https://github.com/yi-nology/jumpserver-mgmt" target="_blank" rel="noopener">
+              源码 <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+        </article>
+
         <article class="card" data-accent="#2563EB">
           <div class="card-head">
             <span class="card-icon" style="--c:#2563EB"><svg width="20" height="20" aria-hidden="true"><use href="#i-board"/></svg></span>
@@ -351,6 +402,25 @@
           <div class="card-foot">
             <div class="chips"><span class="chip">Wails</span><span class="chip">Vue</span><span class="chip">Go</span></div>
             <a class="card-link" href="https://github.com/yi-nology/zentao-mini" target="_blank" rel="noopener">
+              源码 <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" data-accent="#89E051">
+          <div class="card-head">
+            <span class="card-icon" style="--c:#89E051"><svg width="20" height="20" aria-hidden="true"><use href="#i-chip"/></svg></span>
+            <div>
+              <h3 class="card-title">shellkit</h3>
+              <p class="card-tag">Bash 库 · 脚手架 · CLI 框架</p>
+            </div>
+          </div>
+          <p class="card-desc">
+            写运维 shell 的起点：Bash 库 + 脚手架生成器 + CLI 框架，基线 Bash 3.2+，Homebrew 一键安装。
+          </p>
+          <div class="card-foot">
+            <div class="chips"><span class="chip">Bash</span><span class="chip">CLI</span><span class="chip">Homebrew</span></div>
+            <a class="card-link" href="https://github.com/yi-nology/shellkit" target="_blank" rel="noopener">
               源码 <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </div>
@@ -385,8 +455,11 @@
           </div>
         </div>
         <div class="agent-items">
-          <a class="agent-item" href="https://github.com/yi-nology/agent-harness" target="_blank" rel="noopener">
-            <b>agent-harness</b><span>多智能体编排通用内核，只提供确定性编排的机制面</span>
+          <a class="agent-item" href="https://github.com/yi-nology/goagent-kernel" target="_blank" rel="noopener">
+            <b>goagent-kernel</b><span>多智能体编排通用内核，只提供确定性编排的机制面</span>
+          </a>
+          <a class="agent-item" href="https://github.com/yi-nology/goagent-runtime" target="_blank" rel="noopener">
+            <b>goagent-runtime</b><span>运行时装配层：内存 / SQLite / PostgreSQL 集群三档模板</span>
           </a>
           <a class="agent-item" href="https://github.com/yi-nology/agent-memory" target="_blank" rel="noopener">
             <b>agent-memory</b><span>跨会话长期记忆内核：捕获→提炼→晋升→召回→存储→迁移</span>
