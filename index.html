@@ -222,11 +222,12 @@
               <h3 class="card-title">k7s</h3>
               <p class="card-tag">Lens 风格 · Kubernetes 可视化监控</p>
             </div>
-            <span class="card-badge">旗舰</span>
+            <span class="card-badge">kube-mate</span>
           </div>
           <p class="card-desc">
             Tauri 2 + Rust + React 构建的集群监控与运维工具：实时资源表格、服务拓扑、PromQL 即时查询、RBAC 越权审计，
-            内置 AI 助手与 <b>96 个 MCP 工具</b>。桌面 / Web / iPad / Android 四形态，一套代码覆盖全部终端。
+            内置 AI 助手与 <b>96 个 MCP 工具</b>。桌面 / Web / iPad / Android 四形态。产品线已迁至兄弟组织
+            <a href="https://github.com/kube-mate" target="_blank" rel="noopener">kube-mate</a>，仍在活跃开发。
           </p>
           <ul class="card-facts">
             <li><span>96</span> MCP 工具</li>
@@ -237,7 +238,7 @@
             <div class="chips">
               <span class="chip">Tauri 2</span><span class="chip">Rust</span><span class="chip">React</span><span class="chip">MCP</span>
             </div>
-            <a class="card-link" href="https://github.com/yi-nology/k7s" target="_blank" rel="noopener">
+            <a class="card-link" href="https://github.com/kube-mate/k7s" target="_blank" rel="noopener">
               源码 <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
           </div>
@@ -332,12 +333,13 @@
             <span class="card-icon" style="--c:#A78BFA"><svg width="20" height="20" aria-hidden="true"><use href="#i-review"/></svg></span>
             <div>
               <h3 class="card-title">Argus</h3>
-              <p class="card-tag">AI 代码审查机器人</p>
+              <p class="card-tag">PR 自动审查与受控变更</p>
             </div>
           </div>
           <p class="card-desc">
-            多 agent 编排的代码审查——R1-R5 需求复核 / 影响面 / 专家插件 / 确定性裁决；
-            审查工作台管任务、修复审批与合并资格门，工程交付中心覆盖 docker-compose / Helm / 裸 K8s。
+            给它一个 PR，它读代码、对需求、派多个审查专家，把带证据的报告回帖并给出
+            APPROVE / COMMENT / REQUEST_CHANGES 结论；高危修复走审批票，合并与推送走
+            preview→confirm 受控写。R1-R5 全管线 + 24 个 MCP 工具，生产 k3s 在役。
           </p>
           <div class="card-foot">
             <div class="chips"><span class="chip">Go</span><span class="chip">Multi-agent</span><span class="chip">React</span></div>
@@ -456,7 +458,7 @@
         </div>
         <div class="agent-items">
           <a class="agent-item" href="https://github.com/yi-nology/goagent-kernel" target="_blank" rel="noopener">
-            <b>goagent-kernel</b><span>多智能体编排通用内核，只提供确定性编排的机制面</span>
+            <b>goagent-kernel</b><span>确定性编排机制面：报告协议 / 状态机 / 事件总线 / 副作用闸 / 续跑契约</span>
           </a>
           <a class="agent-item" href="https://github.com/yi-nology/goagent-runtime" target="_blank" rel="noopener">
             <b>goagent-runtime</b><span>运行时装配层：内存 / SQLite / PostgreSQL 集群三档模板</span>
@@ -465,7 +467,7 @@
             <b>agent-memory</b><span>跨会话长期记忆内核：捕获→提炼→晋升→召回→存储→迁移</span>
           </a>
           <a class="agent-item" href="https://github.com/yi-nology/pulse" target="_blank" rel="noopener">
-            <b>pulse</b><span>本地优先的项目管理 CLI，飞书双向同步，内置 MCP Server</span>
+            <b>pulse</b><span>本地优先项目管理 CLI：六实体交付闭环，飞书双向同步，内置 MCP Server</span>
           </a>
         </div>
       </div>

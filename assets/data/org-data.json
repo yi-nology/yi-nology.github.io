@@ -6,16 +6,16 @@
     "blog": "https://murphyyi.com",
     "location": "Beijing",
     "avatarUrl": "https://avatars.githubusercontent.com/u/63343176?v=4",
-    "publicRepos": 63,
+    "publicRepos": 54,
     "followers": 3,
     "createdAt": "2020-04-08T09:13:20Z",
     "htmlUrl": "https://github.com/yi-nology"
   },
   "stats": {
-    "publicRepos": 63,
-    "totalStars": 20,
-    "totalForks": 19,
-    "languages": 10,
+    "publicRepos": 54,
+    "totalStars": 19,
+    "totalForks": 10,
+    "languages": 8,
     "members": 1
   },
   "languages": [
@@ -28,27 +28,15 @@
       "count": 5
     },
     {
-      "name": "Rust",
-      "count": 5
-    },
-    {
       "name": "HTML",
       "count": 4
-    },
-    {
-      "name": "Shell",
-      "count": 3
     },
     {
       "name": "Python",
       "count": 2
     },
     {
-      "name": "TypeScript",
-      "count": 2
-    },
-    {
-      "name": "Makefile",
+      "name": "Shell",
       "count": 2
     },
     {
@@ -57,6 +45,10 @@
     },
     {
       "name": "Ruby",
+      "count": 1
+    },
+    {
+      "name": "TypeScript",
       "count": 1
     }
   ],
@@ -396,7 +388,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2023-06-07T14:28:29Z",
-      "pushedAt": "2026-11-12T23:45:00Z"
+      "pushedAt": "2026-11-29T06:58:51Z"
     },
     {
       "name": "common",
@@ -470,7 +462,7 @@
       "fork": false,
       "license": "MIT",
       "createdAt": "2025-12-30T11:39:26Z",
-      "pushedAt": "2026-11-25T23:54:43Z"
+      "pushedAt": "2026-11-29T06:59:04Z"
     },
     {
       "name": "promQLInsights",
@@ -524,7 +516,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-03-01T16:13:44Z",
-      "pushedAt": "2026-11-12T23:44:55Z"
+      "pushedAt": "2026-11-29T07:00:29Z"
     },
     {
       "name": "zentao-mini",
@@ -544,7 +536,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-03-11T09:02:45Z",
-      "pushedAt": "2026-11-25T23:50:27Z"
+      "pushedAt": "2026-11-29T07:00:20Z"
     },
     {
       "name": "rainbow_bridge",
@@ -561,7 +553,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-04-07T06:05:59Z",
-      "pushedAt": "2026-11-24T06:44:25Z"
+      "pushedAt": "2026-11-29T07:00:43Z"
     },
     {
       "name": "go-git-platform",
@@ -579,13 +571,13 @@
       ],
       "stars": 0,
       "forks": 0,
-      "issues": 8,
+      "issues": 4,
       "homepage": "",
       "archived": false,
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-05-14T01:36:07Z",
-      "pushedAt": "2026-11-27T05:11:56Z"
+      "pushedAt": "2026-11-29T02:37:41Z"
     },
     {
       "name": "git-ferry",
@@ -610,7 +602,7 @@
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-05-16T03:35:59Z",
-      "pushedAt": "2026-11-28T18:53:02Z"
+      "pushedAt": "2026-11-28T19:29:33Z"
     },
     {
       "name": "zentao-release-center",
@@ -651,7 +643,7 @@
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-05-28T06:01:23Z",
-      "pushedAt": "2026-11-13T11:25:02Z"
+      "pushedAt": "2026-11-29T07:00:04Z"
     },
     {
       "name": "iam-deploy",
@@ -685,166 +677,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-07-21T15:40:44Z",
-      "pushedAt": "2026-11-25T23:50:20Z"
-    },
-    {
-      "name": "k7s",
-      "fullName": "yi-nology/k7s",
-      "url": "https://github.com/yi-nology/k7s",
-      "description": "k8s  manage tool",
-      "language": "Shell",
-      "topics": [
-        "k7s",
-        "k8s",
-        "k9s",
-        "kube-manager",
-        "kubernetes"
-      ],
-      "stars": 1,
-      "forks": 4,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-01T10:45:21Z",
-      "pushedAt": "2026-10-31T04:15:40Z"
-    },
-    {
-      "name": "k7s-core",
-      "fullName": "yi-nology/k7s-core",
-      "url": "https://github.com/yi-nology/k7s-core",
-      "description": "",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 1,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-17T05:30:11Z",
-      "pushedAt": "2026-10-31T04:15:21Z"
-    },
-    {
-      "name": "k7s-frontend",
-      "fullName": "yi-nology/k7s-frontend",
-      "url": "https://github.com/yi-nology/k7s-frontend",
-      "description": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 2,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-17T05:40:11Z",
-      "pushedAt": "2026-10-31T04:15:36Z"
-    },
-    {
-      "name": "k7s-desktop",
-      "fullName": "yi-nology/k7s-desktop",
-      "url": "https://github.com/yi-nology/k7s-desktop",
-      "description": "",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-17T05:45:48Z",
-      "pushedAt": "2026-09-14T07:39:54Z"
-    },
-    {
-      "name": "k7s-ios",
-      "fullName": "yi-nology/k7s-ios",
-      "url": "https://github.com/yi-nology/k7s-ios",
-      "description": "",
-      "language": "Makefile",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-17T05:48:06Z",
-      "pushedAt": "2026-09-14T07:40:03Z"
-    },
-    {
-      "name": "k7s-android",
-      "fullName": "yi-nology/k7s-android",
-      "url": "https://github.com/yi-nology/k7s-android",
-      "description": "",
-      "language": "Makefile",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-17T07:02:59Z",
-      "pushedAt": "2026-09-14T07:40:11Z"
-    },
-    {
-      "name": "k7s-deps",
-      "fullName": "yi-nology/k7s-deps",
-      "url": "https://github.com/yi-nology/k7s-deps",
-      "description": "",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-17T08:48:06Z",
-      "pushedAt": "2026-08-30T03:19:15Z"
-    },
-    {
-      "name": "k7s-server",
-      "fullName": "yi-nology/k7s-server",
-      "url": "https://github.com/yi-nology/k7s-server",
-      "description": "",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 1,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-18T06:27:18Z",
-      "pushedAt": "2026-10-31T04:15:31Z"
-    },
-    {
-      "name": "k7s-commands",
-      "fullName": "yi-nology/k7s-commands",
-      "url": "https://github.com/yi-nology/k7s-commands",
-      "description": "",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 1,
-      "issues": 0,
-      "homepage": "",
-      "archived": false,
-      "fork": false,
-      "license": "",
-      "createdAt": "2026-08-22T00:52:06Z",
-      "pushedAt": "2026-10-31T04:15:26Z"
+      "pushedAt": "2026-11-29T06:58:56Z"
     },
     {
       "name": "git-ferry-core",
@@ -861,7 +694,7 @@
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-09-12T17:33:24Z",
-      "pushedAt": "2026-11-28T14:33:15Z"
+      "pushedAt": "2026-11-29T07:00:23Z"
     },
     {
       "name": "agentkit",
@@ -900,7 +733,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-09-15T07:57:51Z",
-      "pushedAt": "2026-11-12T16:07:08Z"
+      "pushedAt": "2026-11-29T06:58:38Z"
     },
     {
       "name": "bianque-hub",
@@ -917,7 +750,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "createdAt": "2026-09-30T09:39:07Z",
-      "pushedAt": "2026-11-26T05:54:24Z"
+      "pushedAt": "2026-11-29T06:59:34Z"
     },
     {
       "name": ".github",
@@ -934,7 +767,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-10-17T15:30:55Z",
-      "pushedAt": "2026-11-28T19:06:57Z"
+      "pushedAt": "2026-11-29T07:02:18Z"
     },
     {
       "name": "goagent-kernel",
@@ -945,13 +778,13 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "issues": 5,
+      "issues": 3,
       "homepage": "https://yi-nology.github.io/goagent-kernel/",
       "archived": false,
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-10-18T09:18:49Z",
-      "pushedAt": "2026-11-28T19:15:57Z"
+      "pushedAt": "2026-11-29T02:29:06Z"
     },
     {
       "name": "agent-memory",
@@ -968,7 +801,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-10-19T05:26:08Z",
-      "pushedAt": "2026-11-25T23:44:52Z"
+      "pushedAt": "2026-11-29T07:00:26Z"
     },
     {
       "name": "code-review-service",
@@ -1017,7 +850,7 @@
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-10-27T16:30:26Z",
-      "pushedAt": "2026-11-26T01:50:18Z"
+      "pushedAt": "2026-11-28T19:38:00Z"
     },
     {
       "name": "go-gongfeng",
@@ -1034,7 +867,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "createdAt": "2026-10-30T00:53:28Z",
-      "pushedAt": "2026-11-25T23:46:19Z"
+      "pushedAt": "2026-11-29T07:00:34Z"
     },
     {
       "name": "jumpserver-kit",
@@ -1059,7 +892,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "createdAt": "2026-11-03T18:03:45Z",
-      "pushedAt": "2026-11-25T23:46:55Z"
+      "pushedAt": "2026-11-29T06:51:20Z"
     },
     {
       "name": "jumpserver-mgmt",
@@ -1084,7 +917,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "createdAt": "2026-11-03T18:03:53Z",
-      "pushedAt": "2026-11-26T00:00:54Z"
+      "pushedAt": "2026-11-29T07:00:17Z"
     },
     {
       "name": "jumpserver-exec",
@@ -1109,7 +942,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "createdAt": "2026-11-03T18:04:02Z",
-      "pushedAt": "2026-11-25T23:53:17Z"
+      "pushedAt": "2026-11-29T06:51:54Z"
     },
     {
       "name": "shellkit",
@@ -1142,7 +975,7 @@
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-11-08T11:18:30Z",
-      "pushedAt": "2026-11-22T19:50:51Z"
+      "pushedAt": "2026-11-29T07:00:11Z"
     },
     {
       "name": "open-voice-bridge",
@@ -1159,7 +992,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "createdAt": "2026-11-08T16:28:41Z",
-      "pushedAt": "2026-11-26T00:45:47Z"
+      "pushedAt": "2026-11-29T07:00:40Z"
     },
     {
       "name": "argus-service",
@@ -1170,13 +1003,13 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "issues": 1,
+      "issues": 0,
       "homepage": "https://yi-nology.github.io/argus-service/",
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "createdAt": "2026-11-10T14:05:33Z",
-      "pushedAt": "2026-11-28T19:10:26Z"
+      "pushedAt": "2026-11-29T06:21:31Z"
     },
     {
       "name": "homebrew-shellkit",
@@ -1210,7 +1043,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-11-14T17:16:19Z",
-      "pushedAt": "2026-11-25T23:46:40Z"
+      "pushedAt": "2026-11-29T06:58:24Z"
     },
     {
       "name": "argus-frontend",
@@ -1221,13 +1054,13 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "issues": 2,
+      "issues": 0,
       "homepage": "",
       "archived": false,
       "fork": false,
       "license": "",
       "createdAt": "2026-11-21T04:02:14Z",
-      "pushedAt": "2026-11-28T19:18:34Z"
+      "pushedAt": "2026-11-29T06:17:03Z"
     },
     {
       "name": "argus",
@@ -1244,7 +1077,7 @@
       "fork": false,
       "license": "",
       "createdAt": "2026-11-21T04:02:39Z",
-      "pushedAt": "2026-11-27T15:13:42Z"
+      "pushedAt": "2026-11-29T06:24:02Z"
     },
     {
       "name": "goagent-runtime",
@@ -1261,7 +1094,7 @@
       "fork": false,
       "license": "MIT",
       "createdAt": "2026-11-21T14:31:16Z",
-      "pushedAt": "2026-11-28T18:34:21Z"
+      "pushedAt": "2026-11-29T02:29:04Z"
     }
   ]
 }
